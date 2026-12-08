@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChatVault — Export & archive ChatGPT and Claude conversations, 100% locally</title>
+  <meta name="description" content="ChatVault exports and archives your ChatGPT and Claude conversations entirely in your browser. Zero server upload. No subscription — pay once." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Gate 1 fixed selling points — must stay at the very top -->
+  <div class="sp-banner">
+    <span>🔒 Zero Server Upload — 100% Local Processing</span>
+    <span>💳 No Subscription — Pay Once</span>
+  </div>
+
+  <div class="wrap">
+    <header class="site">
+      <div class="logo">🗄️</div>
+      <h1>ChatVault</h1>
+      <p class="tagline">
+        Export and archive your ChatGPT &amp; Claude conversations as Markdown, JSON, ZIP, or clean PDF —
+        entirely inside your browser. Nothing is uploaded. Ever.
+      </p>
+      <div class="cta-row">
+        <!-- TODO(Gate 3): replace with the real CWS listing URL once published -->
+        <a class="btn btn-primary" href="#" rel="nofollow">Add to Chrome — Free</a>
+        <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_dutIEFNlC7A2DDc1RBlQFsjtyHAj7Foh58zRd3cBYum" rel="nofollow">Get Pro — $19 (launch)</a>
+      </div>
+      <p class="muted" style="color:var(--muted);font-size:13px">Free tier: unlimited single-conversation Markdown/TXT export. No account required.</p>
+    </header>
+
+    <section id="why">
+      <h2>Why ChatVault?</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🔒</div>
+          <h3>Your chats never leave your device</h3>
+          <p>Extraction, conversion, archiving and search all run in your browser. There is no backend, no analytics, no telemetry. The only network call ChatVault ever makes is license-key validation against Polar when you activate Pro.</p>
+        </div>
+        <div class="card">
+          <div class="icon">💳</div>
+          <h3>Pay once, own it</h3>
+          <p>$19 during launch ($29 later). One-time. No subscription, no seat limits, no "pro features" creeping back behind a paywall later.</p>
+        </div>
+        <div class="card">
+          <div class="icon">📦</div>
+          <h3>Built for durability</h3>
+          <p>Markdown with YAML frontmatter, stable JSON schema, collision-free ZIP archives, and full-text search over a local IndexedDB archive. Your export survives any platform change.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Free — unlimited</h3>
+          <p>Export the conversation you have open right now as Markdown or TXT. No limits, no sign-up.</p>
+        </div>
+        <div class="card">
+          <h3>Pro — Batch ZIP archive</h3>
+          <p>Select multiple conversations from the sidebar and export them as one ZIP: Markdown + YAML frontmatter and JSON per conversation, plus a human-readable index.</p>
+        </div>
+        <div class="card">
+          <h3>Pro — Clean local PDF</h3>
+          <p>Print-optimized PDF rendering of any conversation, generated 100% locally by your browser. Supports every script (Latin, Hangul, CJK, emoji).</p>
+        </div>
+        <div class="card">
+          <h3>Pro — Local archive &amp; search</h3>
+          <p>Save conversations into an on-device IndexedDB archive and full-text search titles and message content. Still zero upload.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <h2>See it in action</h2>
+      <!-- TODO(Gate 2→3): capture screenshots/GIF from the loaded extension
+           (chrome://extensions → Load unpacked → dist/chrome-mv3) and drop them
+           in this folder, then replace the placeholder slots with <img> tags.
+           Suggested: popup-free-export.png, popup-batch-zip.png, popup-search.png -->
+      <div class="demo-grid">
+        <div class="demo-slot">[ screenshot: free single-conversation export popup ]<br />(TODO: capture from the extension)</div>
+        <div class="demo-slot">[ screenshot: Pro batch ZIP selection + progress ]<br />(TODO: capture from the extension)</div>
+        <div class="demo-slot">[ screenshot: local archive full-text search ]<br />(TODO: capture from the extension)</div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <div class="free-pro">
+        <div class="price-card">
+          <div class="plan">Free</div>
+          <div class="price">$0 <small>forever</small></div>
+          <ul>
+            <li class="yes">Unlimited single-conversation export</li>
+            <li class="yes">Markdown &amp; TXT formats</li>
+            <li class="yes">No account, no limits</li>
+            <li class="no">Batch ZIP archive</li>
+            <li class="no">Clean PDF export</li>
+            <li class="no">Local archive &amp; full-text search</li>
+          </ul>
+          <!-- TODO(Gate 3): CWS listing URL -->
+          <a class="btn btn-ghost" href="#" rel="nofollow">Add to Chrome</a>
+        </div>
+        <div class="price-card pro">
+          <div class="badge-launch">LAUNCH OFFER</div>
+          <div class="plan">Pro</div>
+          <div class="price"><span class="strike">$29</span> $19 <small>one-time</small></div>
+          <ul>
+            <li class="yes">Everything in Free</li>
+            <li class="yes">Batch ZIP (Markdown + frontmatter / JSON)</li>
+            <li class="yes">100% local clean PDF export</li>
+            <li class="yes">Local archive &amp; full-text search</li>
+            <li class="yes">Lifetime updates for v1.x</li>
+          </ul>
+          <a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_dutIEFNlC7A2DDc1RBlQFsjtyHAj7Foh58zRd3cBYum" rel="nofollow">Get Pro — $19</a>
+        </div>
+      </div>
+      <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:12px">
+        Regular price $29 after the launch window. One payment, no subscription, no upsell ladder.
+      </p>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>FAQ</h2>
+      <details>
+        <summary>Does ChatVault upload my conversations anywhere?</summary>
+        <p>No — ChatVault never uploads anything, and it operates no backend server, analytics, or telemetry. Single-conversation exports are read straight from the page you're on. Batch export asks ChatGPT/Claude's <em>own</em> web APIs for the conversations you selected, using your existing login session (the same same-origin requests your browser makes when you open a conversation) — data flows only between your device and the platform. Everything is then converted, archived, and searched locally. The only other outbound request is license-key validation against Polar when you activate Pro.</p>
+      </details>
+      <details>
+        <summary>Which platforms are supported?</summary>
+        <p>ChatGPT (chatgpt.com) and Claude (claude.ai) web UI in v1.0. The platform layer is an adapter interface, so more platforms can be added in future versions.</p>
+      </details>
+      <details>
+        <summary>Is it really a one-time payment?</summary>
+        <p>Yes. $19 during the launch window, $29 afterwards. No subscription, ever. You get lifetime updates for the v1.x line.</p>
+      </details>
+      <details>
+        <summary>What export formats do I get?</summary>
+        <p>Markdown (with YAML frontmatter), plain TXT, JSON (stable schema), ZIP batch archives, and print-clean PDF. Filenames are Unicode-safe, including Korean and other scripts.</p>
+      </details>
+      <details>
+        <summary>Why does the batch export ask me to open conversations first?</summary>
+        <p>v1.0 extracts conversations that are loaded in your browser. For reliability and rate-limit safety, batch export walks the sidebar list with a safe delay between items and skips anything that can't be read without opening it.</p>
+      </details>
+      <details>
+        <summary>How do I deactivate or uninstall?</summary>
+        <p>Removing the extension deletes all locally stored data (archive, license key, settings) with it. Refunds are handled by Polar per their refund policy.</p>
+      </details>
+    </section>
+  </div>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>
+        <a href="./privacy.html">Privacy Policy</a> ·
+        <a href="./terms.html">Terms of Service</a> ·
+        Support: <a href="mailto:rhtlemfwkd@gmail.com">rhtlemfwkd@gmail.com</a> ·
+        © 2026 ChatVault
+      </p>
+      <p style="font-size:12px">🔒 Zero Server Upload — 100% Local Processing · 💳 No Subscription — Pay Once</p>
+    </div>
+  </footer>
+</body>
+</html>

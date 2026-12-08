@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — ChatVault</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="sp-banner">
+    <span>🔒 Zero Server Upload — 100% Local Processing</span>
+    <span>💳 No Subscription — Pay Once</span>
+  </div>
+  <div class="privacy-body">
+    <h1>Privacy Policy — ChatVault</h1>
+    <p class="muted">Effective date: 2026-12-08 · Last updated: 2026-12-08</p>
+
+    <h2>Summary</h2>
+    <p>
+      ChatVault is a Chrome extension that exports and archives your ChatGPT and Claude conversations.
+      <strong>All processing happens locally in your browser.</strong> ChatVault has no backend server,
+      collects no personal data, runs no analytics, and uploads no conversation content. Ever.
+    </p>
+
+    <h2>What ChatVault stores (on your device only)</h2>
+    <ul>
+      <li><strong>chrome.storage.local:</strong> your license key (if you activate Pro), your entitlement status, and your extension settings.</li>
+      <li><strong>IndexedDB (local archive):</strong> conversations you explicitly choose to save with "Save to archive".</li>
+    </ul>
+    <p>This data never leaves your device. Uninstalling the extension deletes it.</p>
+
+    <h2>Network requests</h2>
+    <p>
+      ChatVault can make exactly two kinds of requests, and both are user-initiated:
+    </p>
+    <ul>
+      <li>
+        <strong>Batch export reads (chatgpt.com / claude.ai):</strong> when you run a batch export, the
+        extension asks <strong>ChatGPT's and Claude's own web APIs</strong> for the conversations you
+        selected, using your existing login session — the same same-origin requests your browser makes
+        when you open a conversation. Data flows only between your device and the platform you're
+        logged into. Nothing is sent to any ChatVault-operated server (none exists).
+      </li>
+      <li>
+        <strong>License validation (api.polar.sh):</strong> when you activate a Pro license, ChatVault
+        sends <strong>only the license key string</strong> (plus the Polar organization id) to Polar to
+        validate it. No conversation content, no browsing data, no identifiers are included. Polar
+        processes the license key as the payment and license-of-record provider; see
+        <a href="https://polar.sh/privacy" rel="noopener">Polar's privacy policy</a> for how they handle it.
+      </li>
+    </ul>
+
+    <h2>What ChatVault does NOT do</h2>
+    <ul>
+      <li>No account creation, no sign-up, no email collection.</li>
+      <li>No analytics, telemetry, crash reporting, or tracking of any kind.</li>
+      <li>No advertising, no third-party embeds, no remote code.</li>
+      <li>No uploading, syncing, or transmission of your conversations to any server. Batch export only <em>reads</em> from ChatGPT/Claude's own APIs with your session; ChatVault operates no servers.</li>
+      <li>No sale or sharing of data (we have none).</li>
+    </ul>
+
+    <h2>Permissions and why</h2>
+    <ul>
+      <li><strong>Content scripts on chatgpt.com and claude.ai:</strong> required to read the conversation you are viewing when you explicitly click "Export", and — for batch export — to request conversation data from the platform's own web APIs using your login session (same-origin reads; see Network requests above). The scripts only act on messages sent by the extension popup; they never run for other purposes and never collect data.</li>
+      <li><strong>Host permissions (chatgpt.com, claude.ai, api.polar.sh):</strong> limited to the two supported platforms and the Polar license-validation endpoint. No broad host access.</li>
+      <li><strong>storage:</strong> to keep settings, license key, and the local archive on your device.</li>
+    </ul>
+
+    <h2>Children's privacy</h2>
+    <p>ChatVault is not directed to children and does not knowingly collect any data.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be posted at this URL with a new effective date, and material changes will be noted in the extension's release notes.</p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions: <a href="mailto:rhtlemfwkd@gmail.com">rhtlemfwkd@gmail.com</a>
+    </p>
+
+    <p style="margin-top:32px"><a href="./index.html">← Back to ChatVault</a> · <a href="./terms.html">Terms of Service</a></p>
+  </div>
+</body>
+</html>
